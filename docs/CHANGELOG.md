@@ -1,3 +1,20 @@
+## [15.0.2](https://github.com/SkeLLLa/fastify-metrics/compare/v15.0.1...v15.0.2) (2026-12-09)
+
+### 🧾 Other
+
+* **deps-dev:** bump @tsconfig/node-lts from 24.0.1 to 26.0.1 ([78af372](https://github.com/SkeLLLa/fastify-metrics/commit/78af37209464df75ee9224783e60b59ba0931e48))
+* **deps-dev:** bump semantic-release from 25.0.9 to 26.0.1 ([0cb786c](https://github.com/SkeLLLa/fastify-metrics/commit/0cb786c18fcb4d88e6acec9f4c1103afb697ba9e))
+* **deps-dev:** bump the all-minor-patch group across 1 directory with 6 updates ([8f2a419](https://github.com/SkeLLLa/fastify-metrics/commit/8f2a4191e525eb11320058a1d9be7a502c231603))
+* **deps-dev:** bump the all-minor-patch group with 3 updates ([3093588](https://github.com/SkeLLLa/fastify-metrics/commit/3093588002cb11d626ce47b19c4d3facaf24ac7e))
+* **deps-dev:** bump the all-minor-patch group with 5 updates ([f668c2d](https://github.com/SkeLLLa/fastify-metrics/commit/f668c2d33a1cd28744fb9a17d1ba024e3d533ed4))
+* **deps:** bump the all-actions group with 3 updates ([f285933](https://github.com/SkeLLLa/fastify-metrics/commit/f2859331892e5fcf602dc93536a6a6d8fdfc2181))
+* **deps:** bump the all-actions group with 4 updates ([44310e9](https://github.com/SkeLLLa/fastify-metrics/commit/44310e93e3b6215cc7f11108119b1a258deb44c8))
+* **deps:** bump the all-actions group with 5 updates ([479cdbf](https://github.com/SkeLLLa/fastify-metrics/commit/479cdbfebf2885481319732ba72ddb2a3a311df1))
+
+### 🛠 Fixes
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([1a83fcc](https://github.com/SkeLLLa/fastify-metrics/commit/1a83fcc4a3b521cc7224a0a1ba434b33313cf66b))
+
 ## [15.0.1](https://github.com/SkeLLLa/fastify-metrics/compare/v15.0.0...v15.0.1) (2026-11-06)
 
 ### 🛠 Fixes
