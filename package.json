@@ -55,7 +55,7 @@
   "devDependencies": {
     "@microsoft/api-documenter": "^7.30.18",
     "@microsoft/api-extractor": "^7.59.4",
-    "@semantic-release/changelog": "^7.0.0",
+    "@semantic-release/changelog": "^8.0.0",
     "@semantic-release/commit-analyzer": "^13.0.1",
     "@semantic-release/exec": "^7.1.0",
     "@semantic-release/git": "^11.0.1",
