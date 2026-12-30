@@ -1,3 +1,9 @@
+## [15.1.1](https://github.com/SkeLLLa/fastify-metrics/compare/v15.1.0...v15.1.1) (2026-12-30)
+
+### 🛠 Fixes
+
+* **deps:** override semver to 7.8.6 for GHSA-rfgr-cjwv-66j6 ([4bc3ef4](https://github.com/SkeLLLa/fastify-metrics/commit/4bc3ef4792387c66b4d23e5f3bbf0657453d3116))
+
 ## [15.1.0](https://github.com/SkeLLLa/fastify-metrics/compare/v15.0.2...v15.1.0) (2026-12-30)
 
 ### 🛠 Fixes
