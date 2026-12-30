@@ -76,7 +76,7 @@
     "typescript": "^7.0.2"
   },
   "peerDependencies": {
-    "@platformatic/prom-client": "^1.0.0",
+    "@platformatic/prom-client": "^1.0.0 || ^2.0.0",
     "fastify": ">=5"
   },
   "peerDependenciesMeta": {

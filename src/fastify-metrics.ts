@@ -264,8 +264,14 @@ export class FastifyMetrics implements IFastifyMetrics {
       // WARN: Looses default labels
       const merged = this.deps.client.Registry.merge(regisitriesToMerge);
 
-      const data = await merged.metrics();
-      return reply.type(merged.contentType).send(data);
+      try {
+        const data = await merged.metrics();
+        return reply.type(merged.contentType).send(data);
+      } finally {
+        // @platformatic/prom-client 2.x keeps event loop monitoring running
+        // until its metrics are removed from every registry, merged included.
+        merged.clear();
+      }
     };
     let routeOptions: RouteOptions;
     const { endpoint } = this.options;

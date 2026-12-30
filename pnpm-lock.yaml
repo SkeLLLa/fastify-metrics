@@ -179,8 +179,8 @@ importers:
   .:
     dependencies:
       '@platformatic/prom-client':
-        specifier: ^1.0.0
-        version: 1.0.0
+        specifier: ^1.0.0 || ^2.0.0
+        version: 2.0.0
       '@prometheus-io/client':
         specifier: ^0.16.1
         version: 0.16.1
@@ -817,8 +817,8 @@ packages:
   '@pinojs/redact@0.4.0':
     resolution: {integrity: sha512-k2ENnmBugE/rzQfEcdWHcCY+/FM3VLzH9cYEsbdsoqrvzAKRhUZeRNhAZvB8OitQJ1TBed3yqWtdjzS6wJKBwg==}
 
-  '@platformatic/prom-client@1.0.0':
-    resolution: {integrity: sha512-O7NfmdBWAm1QJ0LMrtcyCSgWmA+FQEiCyRqvouccmyAuydwLxLdmhcTTW3sEmO5f7bRfXpUVVgTtnFbIqEiHyw==}
+  '@platformatic/prom-client@2.0.0':
+    resolution: {integrity: sha512-gCHEAgzeBgIWxvCxQRrKmjm0Srt1rijtJ95vO0cR/gfG0Qi6+lTmN9cDhZ41b1vE5dg6GPVN/8QNH9eY0FKbVA==}
     engines: {node: ^20 || ^22 || >=24}
 
   '@pnpm/config.env-replace@1.1.0':
@@ -3071,7 +3071,7 @@ snapshots:
 
   '@pinojs/redact@0.4.0': {}
 
-  '@platformatic/prom-client@1.0.0':
+  '@platformatic/prom-client@2.0.0':
     dependencies:
       '@opentelemetry/api': 1.10.0
 

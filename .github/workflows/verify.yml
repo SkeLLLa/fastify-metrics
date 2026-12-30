@@ -43,7 +43,7 @@ jobs:
     strategy:
       matrix:
         node-version: [22.x, 24.x, 26.x]
-        client: [prometheus-io, platformatic, auto-uninstalled]
+        client: [prometheus-io, platformatic, platformatic-v1, auto-uninstalled]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -72,10 +72,13 @@ jobs:
       - name: Remove optional @platformatic/prom-client
         if: matrix.client == 'auto-uninstalled'
         run: rm -rf node_modules/@platformatic
+      - name: Install @platformatic/prom-client 1.x
+        if: matrix.client == 'platformatic-v1'
+        run: pnpm add -D @platformatic/prom-client@^1.0.0
       - name: Test
         run: pnpm test:unit
         env:
-          FASTIFY_METRICS_TEST_CLIENT: ${{ matrix.client == 'auto-uninstalled' && 'auto' || matrix.client }}
+          FASTIFY_METRICS_TEST_CLIENT: ${{ matrix.client == 'auto-uninstalled' && 'auto' || matrix.client == 'platformatic-v1' && 'platformatic' || matrix.client }}
           FASTIFY_METRICS_TEST_EXPECT_NO_PLATFORMATIC: ${{ matrix.client == 'auto-uninstalled' && '1' || '0' }}
       - name: Upload coverage to Codecov
         if: matrix.client == 'prometheus-io' && matrix.node-version == '26.x'
