@@ -187,6 +187,7 @@ overrides:
   js-yaml@>=4.0.0 <=4.1.1: ^4.2.0
   lodash-es@<=4.17.23: ^4.18.1
   minimatch@>=7.0.0 <11.0.1: ^11.0.1
+  semver@>=7.0.0 <7.8.6: ^7.8.6
   lodash-es@>=4.0.0 <=4.17.23: ^4.18.1
   undici@<6.28.0: ^6.28.0
   undici@>=7.0.0 <7.29.0: ^7.29.0
@@ -2194,11 +2195,6 @@ packages:
     resolution: {integrity: sha512-hunMQrEy1T6Jr2uEVjrAIqjwWcQTgOAcIM52C8MY1EZSD3DDNft04XzvYKPqjED65bNVVko0YI38nYeEHCX3yw==}
     engines: {node: '>=12'}
 
-  semver@7.7.4:
-    resolution: {integrity: sha512-vFKC2IEtQnVhpT78h1Yp8wzwrf8CM+MzKMHGJZfBtzhZNycRFnXsHk6E5TxIkkMsgNS7mdX3AGB7x2QM2di4lA==}
-    engines: {node: '>=10'}
-    hasBin: true
-
   semver@7.8.6:
     resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
@@ -2708,7 +2704,7 @@ snapshots:
       diff: 8.0.4
       minimatch: 11.0.28
       resolve: 1.22.14
-      semver: 7.7.4
+      semver: 7.8.6
       source-map: 0.6.1
       typescript: 6.0.3
     transitivePeerDependencies:
@@ -2958,7 +2954,7 @@ snapshots:
       import-lazy: 4.0.0
       jju: 1.4.0
       resolve: 1.22.14
-      semver: 7.7.4
+      semver: 7.8.6
     optionalDependencies:
       '@types/node': 26.6.12
 
@@ -4225,8 +4221,6 @@ snapshots:
       - supports-color
 
   semver-regex@4.0.5: {}
-
-  semver@7.7.4: {}
 
   semver@7.8.6: {}
 
