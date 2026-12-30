@@ -1,3 +1,22 @@
+## [15.1.0](https://github.com/SkeLLLa/fastify-metrics/compare/v15.0.2...v15.1.0) (2026-12-30)
+
+### 🛠 Fixes
+
+* honor a caller logLevel on the metrics route ([77db511](https://github.com/SkeLLLa/fastify-metrics/commit/77db5117ea235264e7b9df0a9a3ccd45ac3f8b75))
+
+### 🧾 Other
+
+* **deps-dev:** bump the all-minor-patch group with 2 updates ([6eb0ff2](https://github.com/SkeLLLa/fastify-metrics/commit/6eb0ff2bd616cca619991e3a12e446f3a689638e))
+* **deps-dev:** bump the all-minor-patch group with 6 updates ([2be852d](https://github.com/SkeLLLa/fastify-metrics/commit/2be852db23cb573226a797cbcd776f42ecf2cbf3))
+* **deps-dev:** update all dependencies, actions and mise tools ([b971d51](https://github.com/SkeLLLa/fastify-metrics/commit/b971d51a13d6ec057756928050de5e8b1f0c36b1))
+* **deps:** bump the all-actions group with 4 updates ([ad69119](https://github.com/SkeLLLa/fastify-metrics/commit/ad691195157888b88f2d4a0b3544581d7f7ba259))
+* **deps:** bump the all-actions group with 5 updates ([187b292](https://github.com/SkeLLLa/fastify-metrics/commit/187b292e6bf505f580424db0e3bd2f5ff7dd1527))
+* **deps:** bump the all-actions group with 6 updates ([362c0d4](https://github.com/SkeLLLa/fastify-metrics/commit/362c0d414bcbea202cd596a65d893bab5f587a10))
+
+### 🚀 Features
+
+* support @platformatic/prom-client 2.x ([da05630](https://github.com/SkeLLLa/fastify-metrics/commit/da05630361d7ac391dba64bc4b41cac01122bd5e))
+
 ## [15.0.2](https://github.com/SkeLLLa/fastify-metrics/compare/v15.0.1...v15.0.2) (2026-12-09)
 
 ### 🧾 Other
