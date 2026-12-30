@@ -72,9 +72,10 @@ jobs:
       - name: Remove optional @platformatic/prom-client
         if: matrix.client == 'auto-uninstalled'
         run: rm -rf node_modules/@platformatic
-      - name: Install @platformatic/prom-client 1.x
+      - name: Use @platformatic/prom-client 1.x
         if: matrix.client == 'platformatic-v1'
-        run: pnpm add -D @platformatic/prom-client@^1.0.0
+        working-directory: node_modules/@platformatic
+        run: ln -sfn "$(readlink prom-client-v1)" prom-client
       - name: Test
         run: pnpm test:unit
         env:
