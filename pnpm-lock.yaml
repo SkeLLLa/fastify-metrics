@@ -213,6 +213,9 @@ importers:
       '@microsoft/api-extractor':
         specifier: ^7.61.2
         version: 7.61.2(@types/node@26.6.12)
+      '@platformatic/prom-client-v1':
+        specifier: npm:@platformatic/prom-client@^1.0.0
+        version: '@platformatic/prom-client@1.0.0'
       '@semantic-release/changelog':
         specifier: ^8.0.0
         version: 8.0.0(@semantic-release/core@1.0.0(supports-color@8.1.1))
@@ -835,6 +838,10 @@ packages:
 
   '@pinojs/redact@0.4.0':
     resolution: {integrity: sha512-k2ENnmBugE/rzQfEcdWHcCY+/FM3VLzH9cYEsbdsoqrvzAKRhUZeRNhAZvB8OitQJ1TBed3yqWtdjzS6wJKBwg==}
+
+  '@platformatic/prom-client@1.0.0':
+    resolution: {integrity: sha512-O7NfmdBWAm1QJ0LMrtcyCSgWmA+FQEiCyRqvouccmyAuydwLxLdmhcTTW3sEmO5f7bRfXpUVVgTtnFbIqEiHyw==}
+    engines: {node: ^20 || ^22 || >=24}
 
   '@platformatic/prom-client@2.0.0':
     resolution: {integrity: sha512-gCHEAgzeBgIWxvCxQRrKmjm0Srt1rijtJ95vO0cR/gfG0Qi6+lTmN9cDhZ41b1vE5dg6GPVN/8QNH9eY0FKbVA==}
@@ -2917,6 +2924,10 @@ snapshots:
     optional: true
 
   '@pinojs/redact@0.4.0': {}
+
+  '@platformatic/prom-client@1.0.0':
+    dependencies:
+      '@opentelemetry/api': 1.10.0
 
   '@platformatic/prom-client@2.0.0':
     dependencies:
