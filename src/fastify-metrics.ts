@@ -282,7 +282,8 @@ export class FastifyMetrics implements IFastifyMetrics {
       routeOptions = {
         url: endpoint,
         method: 'GET',
-        logLevel: this.options.endpointLogLevel ?? 'fatal',
+        logLevel:
+          this.options.endpointLogLevel ?? this.options.logLevel ?? 'fatal',
         exposeHeadRoute: false,
         handler: routeHandler,
       };

@@ -47,6 +47,7 @@ export interface IMetricsPluginOptions {
     defaultMetrics: IDefaultMetricsConfig;
     endpoint: string | null | RouteOptions;
     endpointLogLevel?: LogLevel;
+    logLevel?: LogLevel;
     name: string;
     promClient: typeof client | null;
     routeMetrics: IRouteMetricsConfig;

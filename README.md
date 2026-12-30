@@ -311,6 +311,7 @@ See for details [docs](docs/api/fastify-metrics.imetricspluginoptions.md)
 | [defaultMetrics?](./docs/api/fastify-metrics.imetricspluginoptions.defaultmetrics.md)           | [IDefaultMetricsConfig](./docs/api/fastify-metrics.idefaultmetricsconfig.md)                                        | `{ enabled: true }` |
 | [endpoint?](./docs/api/fastify-metrics.imetricspluginoptions.endpoint.md)                       | string \| null \| [`Fastify.RouteOptions`](https://www.fastify.io/docs/api/latest/Reference/Routes/#routes-options) | `'/metrics'`        |
 | [endpointLogLevel?](./docs/api/fastify-metrics.imetricspluginoptions.endpointloglevel.md)       | Fastify `LogLevel`                                                                                                  | `'fatal'`           |
+| [logLevel?](./docs/api/fastify-metrics.imetricspluginoptions.loglevel.md)                       | Fastify `LogLevel`                                                                                                  | `'fatal'`           |
 | [name?](./docs/api/fastify-metrics.imetricspluginoptions.name.md)                               | string                                                                                                              | `'metrics'`         |
 | [promClient?](./docs/api/fastify-metrics.imetricspluginoptions.promclient.md)                   | client instance \| `null` \| `'auto'` \| `'prometheus-io'` \| `'platformatic'`                                      | `null`              |
 | [routeMetrics?](./docs/api/fastify-metrics.imetricspluginoptions.routemetrics.md)               | [IRouteMetricsConfig](./docs/api/fastify-metrics.iroutemetricsconfig.md)                                            | `{ enabled: true }` |
@@ -319,6 +320,7 @@ See for details [docs](docs/api/fastify-metrics.imetricspluginoptions.md)
 
 - `endpoint` is a URL string, `null` (do not expose the endpoint) or a Fastify `RouteOptions` object. In the object form `method` and `handler` are optional: the plugin always serves `GET` with its own handler, and the object you pass is not modified.
 - `endpointLogLevel` sets the log level of the endpoint route when `endpoint` is a string. The default `'fatal'` keeps the endpoint quiet; consider `'error'` so failures while serving a scrape are logged. With an object `endpoint`, set `logLevel` on the object instead.
+- `logLevel` is used for that same route when `endpointLogLevel` is not set. If neither is set, the route stays at `'fatal'`.
 
 #### Route metrics
 

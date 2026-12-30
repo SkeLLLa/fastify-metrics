@@ -337,12 +337,21 @@ export interface IMetricsPluginOptions {
   /**
    * Log level of the metrics endpoint route when `endpoint` is a string. The
    * default keeps the endpoint quiet; consider `'error'` so failures while
-   * serving a scrape are visible in the logs. Ignored when `endpoint` is a
+   * serving a scrape are visible in the logs. Takes precedence over
+   * {@link IMetricsPluginOptions.logLevel}. Ignored when `endpoint` is a
    * `RouteOptions` object: set `logLevel` on that object instead.
    *
    * @defaultValue `fatal`
    */
   endpointLogLevel?: LogLevel;
+
+  /**
+   * Log level of the metrics endpoint route when `endpoint` is a string and
+   * `endpointLogLevel` is not set. When omitted, the route stays at `fatal` so
+   * scrape requests stay quiet. Ignored when `endpoint` is a `RouteOptions`
+   * object: set `logLevel` on that object instead.
+   */
+  logLevel?: LogLevel;
 
   /**
    * Plugin name that will be registered in fastify instance.
