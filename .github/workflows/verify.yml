@@ -22,12 +22,12 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
+      - uses: jdx/mise-action@a5ec3d509d64a7ab52a24d42140b1d69468bb72d # v5.7.1
         with:
-          install_args: jactionlint zizmor
+          install_args: arbitre zizmor
           cache: false
-      - name: jactionlint
-        run: jactionlint
+      - name: arbitre
+        run: arbitre
       - name: zizmor
         run: zizmor .github/
         env:
@@ -79,7 +79,7 @@ jobs:
           FASTIFY_METRICS_TEST_EXPECT_NO_PLATFORMATIC: ${{ matrix.client == 'auto-uninstalled' && '1' || '0' }}
       - name: Upload coverage to Codecov
         if: matrix.client == 'prometheus-io' && matrix.node-version == '26.x'
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           use_oidc: true
           disable_search: true

@@ -53,27 +53,27 @@
     "fastify-plugin": "^6.0.1"
   },
   "devDependencies": {
-    "@microsoft/api-documenter": "^7.30.18",
-    "@microsoft/api-extractor": "^7.59.4",
-    "@semantic-release/changelog": "^7.0.0",
-    "@semantic-release/commit-analyzer": "^13.0.1",
-    "@semantic-release/exec": "^7.1.0",
-    "@semantic-release/git": "^11.0.1",
-    "@semantic-release/github": "^12.0.10",
-    "@semantic-release/npm": "^13.2.0",
-    "@semantic-release/release-notes-generator": "^14.1.1",
+    "@microsoft/api-documenter": "^7.30.24",
+    "@microsoft/api-extractor": "^7.61.2",
+    "@semantic-release/changelog": "^8.0.0",
+    "@semantic-release/commit-analyzer": "^14.0.0",
+    "@semantic-release/exec": "^8.0.1",
+    "@semantic-release/git": "^12.0.0",
+    "@semantic-release/github": "^13.0.2",
+    "@semantic-release/npm": "^14.0.1",
+    "@semantic-release/release-notes-generator": "^15.0.1",
     "@tsconfig/node-lts": "^26.0.1",
-    "@tsconfig/strictest": "^2.0.8",
-    "@types/node": "^26.6.5",
-    "conventional-changelog-conventionalcommits": "9.3.1",
-    "fastify": "^5.12.7",
+    "@tsconfig/strictest": "^2.0.9",
+    "@types/node": "^26.6.12",
+    "conventional-changelog-conventionalcommits": "10.4.3",
+    "fastify": "^5.12.10",
     "globstar": "^1.0.0",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.89.0",
-    "oxlint-tsgolint": "^7.0.2005",
-    "semantic-release": "^26.0.1",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "semantic-release": "^26.0.3",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
   },
   "peerDependencies": {
     "@platformatic/prom-client": "^1.0.0",
@@ -94,5 +94,5 @@
     "node": ">=22.19.0",
     "pnpm": ">=12"
   },
-  "packageManager": "pnpm@12.16.1"
+  "packageManager": "pnpm@12.31.0"
 }

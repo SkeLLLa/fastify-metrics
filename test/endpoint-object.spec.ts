@@ -24,7 +24,7 @@ void describe('endpoint as object', () => {
             preHandlerCalled = true;
             done();
           },
-        } as RouteOptions,
+        },
         defaultMetrics: {
           enabled: true,
         },
