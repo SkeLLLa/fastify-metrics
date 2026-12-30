@@ -72,6 +72,20 @@ void describe('endpointLogLevel', () => {
     );
   });
 
+  void it('applies a caller logLevel to the string endpoint', async () => {
+    assert.strictEqual(await getEndpointLogLevel({ logLevel: 'info' }), 'info');
+  });
+
+  void it('prefers endpointLogLevel over a caller logLevel', async () => {
+    assert.strictEqual(
+      await getEndpointLogLevel({
+        endpointLogLevel: 'error',
+        logLevel: 'info',
+      }),
+      'error',
+    );
+  });
+
   void it('does not affect the object endpoint', async () => {
     assert.notStrictEqual(
       await getEndpointLogLevel({
