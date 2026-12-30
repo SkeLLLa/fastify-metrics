@@ -59,5 +59,24 @@ Enables collection of default prometheus client metrics (e.g. node.js vitals lik
 
 
 </td></tr>
+<tr><td>
+
+[eventLoopMonitoringWindow?](./fastify-metrics.idefaultmetricsconfig.eventloopmonitoringwindow.md)
+
+
+</td><td>
+
+
+</td><td>
+
+number
+
+
+</td><td>
+
+_(Optional)_ Length in milliseconds of the window used for event loop lag statistics. Set it to at least the scrape interval. Only supported by `@platformatic/prom-client` 2.x; other clients ignore it.
+
+
+</td></tr>
 </tbody></table>
 

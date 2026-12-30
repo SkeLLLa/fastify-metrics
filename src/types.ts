@@ -42,6 +42,15 @@ export interface IDefaultMetricsConfig extends DefaultMetricsCollectorConfigurat
    * @defaultValue `true`
    */
   enabled: boolean;
+
+  /**
+   * Length in milliseconds of the window used for event loop lag statistics.
+   * Set it to at least the scrape interval. Only supported by
+   * `@platformatic/prom-client` 2.x; other clients ignore it.
+   *
+   * @defaultValue `60000`
+   */
+  eventLoopMonitoringWindow?: number;
 }
 
 /**

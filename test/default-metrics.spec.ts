@@ -115,6 +115,45 @@ void describe('default metrics', () => {
     });
   });
 
+  void it('releases the merged registry after each scrape', async (t) => {
+    const register = new client.Registry();
+    const app = fastify();
+    await app.register(
+      fastifyPlugin,
+      withClient({
+        defaultMetrics: {
+          enabled: true,
+          register,
+          eventLoopMonitoringWindow: 30_000,
+        },
+        routeMetrics: { enabled: false },
+      }),
+    );
+    await app.ready();
+
+    const merge = t.mock.method(client.Registry, 'merge');
+    try {
+      for (let i = 0; i < 2; i++) {
+        const { payload } = await app.inject({
+          method: 'GET',
+          url: '/metrics',
+        });
+        assertLineMatches(
+          payload.split('\n'),
+          /nodejs_eventloop_lag_seconds \d+/,
+        );
+      }
+      assert.strictEqual(merge.mock.callCount(), 2);
+      for (const { result } of merge.mock.calls) {
+        assert.strictEqual(result?.getMetricsAsArray().length, 0);
+      }
+      assert.ok(register.getMetricsAsArray().length > 0);
+    } finally {
+      register.clear();
+      await app.close();
+    }
+  });
+
   void describe('{ enabled = true; endpoint = null }', () => {
     let app = fastify();
 

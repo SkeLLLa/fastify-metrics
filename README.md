@@ -155,6 +155,13 @@ pnpm i @platformatic/prom-client
 
 The plugin auto-detects it on startup. No code changes required.
 
+### Supported versions
+
+Both `1.x` and `2.x` are supported. Differences to be aware of in `2.x`:
+
+- Scrapes no longer reset the event loop lag statistics (`nodejs_eventloop_lag_{min,max,mean,stddev,p50,p90,p99}_seconds`). They cover the last one to two windows of `defaultMetrics.eventLoopMonitoringWindow` milliseconds (default `60000`). Set it to at least your scrape interval.
+- Custom registries (`defaultMetrics.register`) must be created with the same client, for example `new client.Registry()` with `client` imported from `@platformatic/prom-client`. With a registry from another client, the event loop lag statistics are not collected correctly.
+
 ### Client selection
 
 The `promClient` option selects the client implementation:
