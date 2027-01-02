@@ -27,8 +27,21 @@
     "test": "test"
   },
   "main": "dist/index.js",
-  "module": "dist/index.js",
+  "module": "dist/index.mjs",
   "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    },
+    "./dist": "./dist/index.js",
+    "./*/": "./*/index.js",
+    "./dist/*.d.ts": "./dist/*.d.ts",
+    "./dist/*.d.ts.map": "./dist/*.d.ts.map",
+    "./dist/*.js": "./dist/*.js",
+    "./dist/*": "./dist/*.js",
+    "./package.json": "./package.json"
+  },
   "publishConfig": {
     "main": "dist/index.js",
     "typings": "dist/index.d.ts",
@@ -45,8 +58,8 @@
     "lint:packages": "pnpm audit --prod --audit-level=high",
     "release": "semantic-release",
     "test": "pnpm run lint && pnpm run test:unit",
-    "test:unit": "node --no-warnings --import tsx --experimental-test-coverage --test-reporter=lcov --test-reporter-destination=lcov.info --test test/** --test-coverage-exclude=test/**",
-    "test:unit:local": "node --no-warnings --import tsx --experimental-test-coverage --test test/** --test-coverage-exclude=test/**"
+    "test:unit": "node --no-warnings --import tsx --experimental-test-coverage --test-reporter=lcov --test-reporter-destination=lcov.info --test-coverage-exclude=test/** --test test/**",
+    "test:unit:local": "node --no-warnings --import tsx --experimental-test-coverage --test-coverage-exclude=test/** --test test/**"
   },
   "dependencies": {
     "@prometheus-io/client": "^0.16.1",

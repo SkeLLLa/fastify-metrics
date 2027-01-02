@@ -225,7 +225,19 @@ console.log(app.metrics.client); // the active prometheus client module
 
 ## Usage
 
-Add it to your project like regular fastify plugin. Use `register` method and pass options to it.
+Add it to your project like a regular Fastify plugin. Both ESM (`import`) and CommonJS (`require`) are supported.
+
+ESM:
+
+```js
+import fastify from 'fastify';
+import metricsPlugin from 'fastify-metrics';
+
+const app = fastify();
+await app.register(metricsPlugin, { endpoint: '/metrics' });
+```
+
+CommonJS:
 
 ```js
 const fastify = require('fastify');
